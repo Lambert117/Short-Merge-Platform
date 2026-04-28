@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/vite-env.d.ts","./src/api/client.ts","./src/api/projects.ts","./src/types/project.ts","./src/app.vue"],"version":"6.0.3"}

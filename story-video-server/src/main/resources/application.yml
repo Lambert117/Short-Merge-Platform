@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: story-video-server
+  datasource:
+    url: jdbc:mysql://localhost:3306/story_video?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC
+    username: story_video
+    password: story_video
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+
+python-ai:
+  base-url: http://localhost:8000
+  internal-token: change-me
